@@ -1,0 +1,53 @@
+        .image-button img {
+            height: 24px;
+            margin-right: 8px;
+        }
+
+
+        .nav-bar li a {
+            color: white;
+            text-align: center;
+            padding: 16px;
+            text-decoration: none;
+        }
+
+        .nav-bar li a:hover {
+            background-color: #f5e3d5;
+            color: black;
+        }
+
+        .nav-right ul li a[href="save.html"]:hover img {
+            content: url("images/icon/nav-save-h.png");
+            max-width: 48px;
+            
+        }
+
+        .nav-right ul li a[href="registerNlogin.html"]:hover img {
+            content: url("images/icon/nav-profile-h.png");
+            max-width: 48px;
+            
+        }
+
+        .nav-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: red;
+            height: 46px;
+        }
+
+        .nav-bar ul {
+            display: flex;
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            background-color: red;
+        }
+
+        .nav-left,
+        .nav-right {
+
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
