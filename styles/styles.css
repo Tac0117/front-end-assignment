@@ -1,1 +1,5 @@
 @import url(./navbar.css);
+
+body {
+    background-color: #f5e3d5;
+}
